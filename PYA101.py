@@ -3,6 +3,8 @@
 # 再以每列印兩個的方式，先列印向右靠齊，
 # 再列印向左靠齊，左右皆以直線 |（Vertical bar）作為邊界。
 
+#試驗修改檔案
+
 X1 = eval(input())
 X2 = eval(input())
 X3 = eval(input())
